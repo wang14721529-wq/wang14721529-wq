@@ -25,4 +25,4 @@ Student developer building **local-first AI tools, MCP servers, and lightweight 
 ## Links
 
 - All Repositories: [github.com/wang14721529-wq?tab=repositories](https://github.com/wang14721529-wq?tab=repositories)
-- PyPI packages (preparing release): `ctxslim`, `windive`, `filelink`, `audiotrim`, `ntfs-diskscan`
+- PyPI packages: published [`windive`](https://pypi.org/project/windive/), [`filelink`](https://pypi.org/project/filelink/), [`audiotrim`](https://pypi.org/project/audiotrim/) · preparing release: `ctxslim`, `ntfs-diskscan`
